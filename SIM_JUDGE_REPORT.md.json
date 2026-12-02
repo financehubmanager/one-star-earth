@@ -1,0 +1,278 @@
+{
+ "slug": "u-obitoo2005-one-star-reviews-of-planet-earth-82746f2b",
+ "provider": "deepseek",
+ "model": "deepseek/deepseek-v4.1-flash:free",
+ "verdict": "WORTH SUBMIT",
+ "win_rate": 1.0,
+ "n_calls": 6,
+ "total_tokens": 18091,
+ "duels": [
+  [
+   "OLD",
+   {
+    "x": "NEW",
+    "y": "OLD",
+    "calls": [
+     {
+      "order": [
+       "NEW",
+       "OLD"
+      ],
+      "winner": "NEW",
+      "margin": 3,
+      "deciding_criterion": 1,
+      "per_criterion": [
+       {
+        "criterion": 1,
+        "winner": "A",
+        "note": "A explicitly frames a one-star review of Earth, while B reads as a stray sock/dryer joke."
+       },
+       {
+        "criterion": 2,
+        "winner": "A",
+        "note": "A's water-vs-thirst irony lands more directly as a planet complaint than B's dryer non sequitur."
+       },
+       {
+        "criterion": 3,
+        "winner": "A",
+        "note": "A names a concrete, recognizable planet flaw: abundant water yet houseplant thirst."
+       },
+       {
+        "criterion": 4,
+        "winner": "tie",
+        "note": "Both are tight one-liners with clear turns and little wasted wording."
+       },
+       {
+        "criterion": 5,
+        "winner": "B",
+        "note": "B's cosmic-vs-mundane sock mystery is a fresher angle, though it remains off-subject as a review."
+       }
+      ],
+      "reason": "A wins because it is unmistakably a one-star review of Earth with a concrete planet complaint; B is a funny stray joke about socks and the dryer, so it loses under criterion 1.",
+      "tokens": 4607
+     },
+     {
+      "order": [
+       "OLD",
+       "NEW"
+      ],
+      "winner": "NEW",
+      "margin": 3,
+      "deciding_criterion": 1,
+      "per_criterion": [
+       {
+        "criterion": 1,
+        "winner": "B",
+        "note": "B explicitly reads as a one-star review of Earth, while A is a stray joke about socks."
+       },
+       {
+        "criterion": 2,
+        "winner": "B",
+        "note": "B's water-versus-houseplant irony lands more clearly as a first-read laugh."
+       },
+       {
+        "criterion": 3,
+        "winner": "B",
+        "note": "B names a concrete, recognizable complaint about water access; A's dryer socks are not a planetary flaw."
+       },
+       {
+        "criterion": 4,
+        "winner": "A",
+        "note": "A is a single tight sentence with a clean cosmic-to-mundane turn."
+       },
+       {
+        "criterion": 5,
+        "winner": "A",
+        "note": "A's cosmic-order-to-missing-socks angle is fresher than the familiar 71% water plant joke."
+       }
+      ],
+      "reason": "B wins criterion 1 because it is an explicit on-subject 1-star review of Earth, while A is a stray joke about socks; that primary failure decides despite A's tighter one-line construction.",
+      "tokens": 4530
+     }
+    ],
+    "avg_margin": 3.0,
+    "winner": "NEW",
+    "n_calls": 2,
+    "total_tokens": 9137
+   }
+  ],
+  [
+   "REF-Fortune-R2-#11",
+   {
+    "x": "NEW",
+    "y": "REF-Fortune-R2-#11",
+    "calls": [
+     {
+      "order": [
+       "NEW",
+       "REF-Fortune-R2-#11"
+      ],
+      "winner": "NEW",
+      "margin": 5,
+      "deciding_criterion": 1,
+      "per_criterion": [
+       {
+        "criterion": 1,
+        "winner": "A",
+        "note": "A is an on-subject 1-star review of Planet Earth; B is an off-subject aphorism."
+       },
+       {
+        "criterion": 2,
+        "winner": "A",
+        "note": "A's houseplant/false-advertising twist lands as a clearer first-read laugh."
+       },
+       {
+        "criterion": 3,
+        "winner": "A",
+        "note": "A names a concrete planet flaw: abundant water yet houseplants die of thirst."
+       },
+       {
+        "criterion": 4,
+        "winner": "A",
+        "note": "A is tight and has a clear review setup and turn; B is also tight but not a review."
+       },
+       {
+        "criterion": 5,
+        "winner": "A",
+        "note": "A's false-advertising angle is fresher and still amusing; B is more solemn than amusing."
+       }
+      ],
+      "reason": "Entry B is not a 1-star review of Planet Earth, while Entry A is clearly on-subject and delivers a specific, funny complaint. Criterion 1 therefore decides overwhelmingly for A.",
+      "tokens": 2118
+     },
+     {
+      "order": [
+       "REF-Fortune-R2-#11",
+       "NEW"
+      ],
+      "winner": "NEW",
+      "margin": 5,
+      "deciding_criterion": 1,
+      "per_criterion": [
+       {
+        "criterion": 1,
+        "winner": "B",
+        "note": "B is a 1-star review of Planet Earth; A is off-subject and not a review."
+       },
+       {
+        "criterion": 2,
+        "winner": "B",
+        "note": "B delivers a clearer first-read laugh from the houseplant observation."
+       },
+       {
+        "criterion": 3,
+        "winner": "B",
+        "note": "B makes a concrete complaint about water abundance versus household plant thirst."
+       },
+       {
+        "criterion": 4,
+        "winner": "B",
+        "note": "B has a tight setup and turn; A is a stray aphorism."
+       },
+       {
+        "criterion": 5,
+        "winner": "B",
+        "note": "B offers a fresh, repeatable angle; A is not on the required subject."
+       }
+      ],
+      "reason": "Criterion 1 decides: B is an on-subject 1-star review of Planet Earth, while A is an off-subject motivational line. B also wins the later criteria, making the margin overwhelming.",
+      "tokens": 983
+     }
+    ],
+    "avg_margin": 5.0,
+    "winner": "NEW",
+    "n_calls": 2,
+    "total_tokens": 3101
+   }
+  ],
+  [
+   "REF-MondayCommit-v3-final",
+   {
+    "x": "NEW",
+    "y": "REF-MondayCommit-v3-final",
+    "calls": [
+     {
+      "order": [
+       "NEW",
+       "REF-MondayCommit-v3-final"
+      ],
+      "winner": "NEW",
+      "margin": 5,
+      "deciding_criterion": 1,
+      "per_criterion": [
+       {
+        "criterion": 1,
+        "winner": "A",
+        "note": "A is a 1-star review of Planet Earth; B is a tech incident note, not a review of the planet."
+       },
+       {
+        "criterion": 2,
+        "winner": "B",
+        "note": "B's self-own security twist is a sharper first-read laugh for readers who get the context."
+       },
+       {
+        "criterion": 3,
+        "winner": "A",
+        "note": "A makes a concrete, recognizable complaint about Earth's water not reaching houseplants."
+       },
+       {
+        "criterion": 4,
+        "winner": "A",
+        "note": "A is a tight one-liner with a clear setup and turn; B is longer and more context-dependent."
+       },
+       {
+        "criterion": 5,
+        "winner": "B",
+        "note": "B's angle is more novel, though it is off-subject for this contest."
+       }
+      ],
+      "reason": "A wins on criterion 1 because it is actually a 1-star review of Planet Earth, while B is an off-subject tech incident note. That categorical failure outweighs B's stronger novelty and first-read twist.",
+      "tokens": 3436
+     },
+     {
+      "order": [
+       "REF-MondayCommit-v3-final",
+       "NEW"
+      ],
+      "winner": "NEW",
+      "margin": 5,
+      "deciding_criterion": 1,
+      "per_criterion": [
+       {
+        "criterion": 1,
+        "winner": "B",
+        "note": "B is an actual one-star review of Planet Earth; A is an incident report about a database."
+       },
+       {
+        "criterion": 2,
+        "winner": "B",
+        "note": "B's laugh comes from the planet's water paradox; A's twist is a tech anecdote, not an observation about Earth."
+       },
+       {
+        "criterion": 3,
+        "winner": "B",
+        "note": "B names a concrete planetary flaw, abundant water that still leaves houseplants thirsty; A complains about prod."
+       },
+       {
+        "criterion": 4,
+        "winner": "B",
+        "note": "B is a tight one-liner with a clear turn; A is a fragmented incident note."
+       },
+       {
+        "criterion": 5,
+        "winner": "B",
+        "note": "B's angle is familiar but still works on reread; A is off-topic and not a review."
+       }
+      ],
+      "reason": "Entry A is not a review of Planet Earth at all, while Entry B is an on-subject one-star review with a clear, concrete planetary complaint. That first-criterion failure is decisive.",
+      "tokens": 2417
+     }
+    ],
+    "avg_margin": 5.0,
+    "winner": "NEW",
+    "n_calls": 2,
+    "total_tokens": 5853
+   }
+  ]
+ ]
+}
